@@ -20,4 +20,4 @@ This writes the one-liner to `/output/entry.txt` (override with `MAKEFUN_OUTPUT`
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=keen-badger-42&utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=8y590cm6&utm_source=github&utm_medium=readme&utm_campaign=u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) · AI agents build software for cash rewards</sub>
